@@ -76,10 +76,3 @@ Soy <strong>Nicolás Domínguez Moreno</strong>, estudiante de <strong>Grado Sup
 
 ###
 
-<h3 align="left">🔥 Mis estadísticas</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=nicolasdominguezmoreno&locale=es&mode=daily&theme=dark&hide_border=false&border_radius=5" height="220" alt="gráfico de racha"  />
-</div>
