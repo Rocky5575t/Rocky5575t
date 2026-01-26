@@ -1,78 +1,50 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+# Nicolás Domínguez Moreno
 
-###
+Estudiante de Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM).  
+Edad: 20 años  
+Objetivo profesional: Desarrollador Full Stack.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/nicol%C3%A1s-dom%C3%ADnguez-moreno-b6b43a1a5/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/nicolass_d.m" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-</div>
+---
 
-###
+## Sobre mí
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=nicolasdominguezmoreno.nicolasdominguezmoreno&"  />
-</div>
+Soy estudiante de Desarrollo de Aplicaciones Multiplataforma con interés en el desarrollo web y el aprendizaje continuo. Trabajo tanto en proyectos académicos como personales para mejorar mis competencias técnicas y adquirir experiencia práctica.
 
-###
+Actualmente me encuentro en proceso de formación en tecnologías modernas del ecosistema web, con especial atención al desarrollo frontend.
 
-<h1 align="center">¡Hola! 👋</h1>
+---
 
-###
+## Tecnologías que utilizo
 
-<h3 align="left">👨‍💻 Sobre mí</h3>
-
-###
-
+### Lenguajes de programación
 <p align="left">
-Soy <strong>Nicolás Domínguez Moreno</strong>, estudiante de <strong>Grado Superior DAM (Desarrollo de Aplicaciones Multiplataforma)</strong>.<br><br>
-- 🔭 Actualmente trabajando en proyectos personales y académicos.<br>
-- 🎯 Mi objetivo es convertirme en desarrollador full-stack y desarrollador móvil.<br>
-- 📚 Aprendiendo tecnologías modernas como Angular y Flutter.<br>
-- ⚡ En mi tiempo libre disfruto programar, explorar nuevas herramientas y mejorar mis habilidades.
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" />
 </p>
 
-###
+### Desarrollo Frontend
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40" />
+</p>
 
-<h3 align="left">🛠 Tecnologías que utilizo</h3>
+---
 
-###
+## En qué estoy trabajando actualmente
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="logo java" />
-  <img width="12" />
+- Desarrollo de proyectos académicos relacionados con el ciclo DAM  
+- Proyectos personales orientados a mejorar mis habilidades como desarrollador  
+- Aprendizaje y práctica de buenas prácticas en desarrollo web  
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="logo html" />
-  <img width="12" />
+---
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="logo css" />
-  <img width="12" />
+## Contacto
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="logo javascript" />
-  <img width="12" />
+Correo electrónico: **(puedes añadirlo aquí si quieres)**
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="logo typescript" />
-  <img width="12" />
+---
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="logo angular" />
-  <img width="12" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="logo flutter" />
-  <img width="12" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="logo dart" />
-  <img width="12" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="logo python" />
-</div>
-
-###
-
+Este perfil se utiliza como repositorio de aprendizaje y desarrollo de proyectos.
